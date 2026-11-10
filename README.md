@@ -94,12 +94,14 @@ Keep both terminals running while using the chatbot.
 5. The backend returns the corresponding predefined response and follow-up options.
 6. The frontend displays the response and allows the user to continue navigating.
 
-## Current Development Status
+## ## Current Development Status
 
 - Customer journey and its follow-up questions have been implemented.
+- Vendor journey and its predefined conversation flows have been implemented.
 - Main menu and start-again navigation are implemented.
-- Chatbot interface has been updated based on the provided design reference.
-- Vendor journey is pending further development and testing.
+- Chatbot interface has been redesigned with a simple blue colour theme.
+- Frontend is connected to the Express backend.
+- Changes have been committed and pushed to the main branch on GitHub.
 
 ## Project Scope
 
